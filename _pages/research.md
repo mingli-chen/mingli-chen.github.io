@@ -16,7 +16,7 @@ You can also find my articles on  <a href="{{site.author.googlescholar}}">my Goo
 
 ## SELECTED PUBLICATIONS
 * <a href = "https://arxiv.org/abs/1607.00286" target = "_blank"> **Quantile Graphical Models: Prediction and Conditional Independence with Applications to Systemic Risk** </a>
-    * with <a href="https://people.duke.edu/~abn5/belloni-index.html?_gl=1*17po9rl*_gcl_au*MjE4MTA4MjI0LjE3MzkwNjM2MjU.*_ga*MTkxMTA3ODA4NS4xNzM5MDYzNjI1*_ga_1QY6PJLGK7*MTczOTA2MzYyNC4xLjAuMTczOTA2MzYyOC41Ni4wLjA." target="_blank">Alexandre Belloni</a> (Duke) and <a href="http://www.mit.edu/~vchern/" target="_blank">Victor Chernozhukov</a>  (MIT)
+    * with <a href="https://people.duke.edu/~abn5/belloni-index.html?_gl=1*17po9rl*_gcl_au*MjE4MTA4MjI0LjE3MzkwNjM2MjU.*_ga*MTkxMTA3ODA4NS4xNzM5MDYzNjI1*_ga_1QY6PJLGK7*MTczOTA2MzYyNC4xLjAuMTczOTA2MzYyOC41Ni4wLjA." target="_blank">Alexandre Belloni</a> (Chicago Booth School of Business) and <a href="http://www.mit.edu/~vchern/" target="_blank">Victor Chernozhukov</a>  (MIT)
     * **Journal of Econometrics**, accepted
 
         <details>
@@ -29,7 +29,7 @@ You can also find my articles on  <a href="{{site.author.googlescholar}}">my Goo
 
 
 * <a href = "https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-1/High-dimensional-latent-panel-quantile-regression-with-an-application-to/10.1214/22-AOS2223.short" target = "_blank"> **High Dimensional Latent Panel Quantile Regression with an Application to Asset Pricing** </a>
-    * with <a href="https://people.duke.edu/~abn5/belloni-index.html?_gl=1*17po9rl*_gcl_au*MjE4MTA4MjI0LjE3MzkwNjM2MjU.*_ga*MTkxMTA3ODA4NS4xNzM5MDYzNjI1*_ga_1QY6PJLGK7*MTczOTA2MzYyNC4xLjAuMTczOTA2MzYyOC41Ni4wLjA." target="_blank">Alexandre Belloni</a>  (Duke University, Fuqua School of Business),  <a href="https://hernanmp.github.io" target="_blank">Oscar Hernan Madrid Padilla</a> (UCLA, Department of Statistics & Data Science), and <a href = "https://scholar.google.com/citations?user=_aNDSysAAAAJ&hl=en" target = "_blank">Kevin Wang</a> (Harvard Business School)
+    * with <a href="https://people.duke.edu/~abn5/belloni-index.html?_gl=1*17po9rl*_gcl_au*MjE4MTA4MjI0LjE3MzkwNjM2MjU.*_ga*MTkxMTA3ODA4NS4xNzM5MDYzNjI1*_ga_1QY6PJLGK7*MTczOTA2MzYyNC4xLjAuMTczOTA2MzYyOC41Ni4wLjA." target="_blank">Alexandre Belloni</a>  (Chicago Booth School of Business),  <a href="https://hernanmp.github.io" target="_blank">Oscar Hernan Madrid Padilla</a> (UCLA, Department of Statistics & Data Science), and <a href = "https://scholar.google.com/citations?user=_aNDSysAAAAJ&hl=en" target = "_blank">Kevin Wang</a> (Harvard Business School)
     * **Annals of Statistics**, Volume 51, Issue 1, Feb 2023, Pages 96-121. 
 
         <details>
